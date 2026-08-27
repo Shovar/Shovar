@@ -24,7 +24,7 @@
 
 **Languages**
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=go,py,java,cpp&theme=dark" />
+<img src="https://skillicons.dev/icons?i=go,py,java,cpp,bash&theme=dark" />
 
 </td>
 <td align="center" width="33%">
@@ -41,7 +41,7 @@
 **GitOps & CI/CD**
 <br/><br/>
 <img src="https://cdn.simpleicons.org/argo/EF7B4D" height="48" width="48"/>
-<img src="https://skillicons.dev/icons?i=gitlab,git,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=github,gitlab,git&theme=dark" />
 
 </td>
 </tr>
@@ -50,7 +50,7 @@
 
 **Data & Observability**
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,redis,grafana,prometheus&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,grafana,prometheus&theme=dark" />
 
 </td>
 <td align="center">
