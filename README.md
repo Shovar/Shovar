@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00ADD8&center=true&vCenter=true&width=600&lines=Software+Engineer+%40+CaixaBank;Go+microservices+on+multi-cluster+Kubernetes;GitOps+%C2%B7+Istio+%C2%B7+Vault+%C2%B7+ArgoCD;Currently+studying+Robotics+%26+Automation" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00ADD8&center=true&vCenter=true&width=600&lines=Software+Engineer+%40+CaixaBank;Go+microservices+on+multi-cluster+Kubernetes;GitOps+%C2%B7+Istio+%C2%B7+Vault+%C2%B7+ArgoCD;Robotics+%26+Automation" alt="Typing SVG" />
 
 </div>
 
