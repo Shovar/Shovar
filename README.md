@@ -1,96 +1,41 @@
 <div align="center">
 
-<img src="./assets/profile-shell.gif" width="100%" alt="Toni García Alcón. Go · Kubernetes · Cloud-Native. Software Engineer @ CaixaBank. Go microservices on multi-cluster Kubernetes. GitOps · Istio · Vault · ArgoCD. Robotics & Automation." />
+<img src="./assets/header.svg" width="100%" alt="Toni García Alcón. Go · Kubernetes · Cloud-Native. Software Engineer @ CaixaBank. Go microservices on multi-cluster Kubernetes. GitOps · Istio · Vault · ArgoCD. Robotics &amp; Automation." />
 
-<a href="mailto:9300toni@gmail.com"><img src="https://img.shields.io/badge/Email-C9A7FF?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/"><img src="https://img.shields.io/badge/LinkedIn-B99AE8?style=for-the-badge&logo=linkedin&logoColor=111111" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Barcelona%2C%20Spain-8D70B8?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Barcelona, Spain" />
-
-</div>
-
-## `> Tech Stack`
-
-<div align="center">
-
-<img src="./assets/tech-stack.svg" width="100%" alt="Tech stack. Languages: Go, Python, Java, C++, Bash. Cloud-Native and Containers: Kubernetes, Docker, Helm, Istio. GitOps and CI/CD: Argo, GitHub, GitLab, Git. Data and Observability: PostgreSQL, Grafana, Prometheus. Robotics: ROS, Gazebo, RViz. AI and Agentic Tools: GitHub Copilot, Claude, Herdr, Orca." />
+<a href="mailto:9300toni@gmail.com"><img src="./assets/chip-email.svg" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/"><img src="./assets/chip-linkedin.svg" alt="LinkedIn" /></a>
+<img src="./assets/chip-location.svg" alt="Barcelona, Spain" />
 
 </div>
 
-## `> Where I work`
+<h2 align="center"><img src="./assets/title-stack.svg" width="100%" alt="Tech Stack" /></h2>
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### CaixaBank Tech
-**Software Engineer** · *Apr 2025 – Present*
-
-- Go microservices for multi-cluster K8s
-- K8s service-publishing API + Istio + Vault
-- GitOps automation (ArgoCD + webhooks)
-- Distributed locking & write-behind cache
-- Observability with Grafana
-
-</td>
-<td width="50%" valign="top">
-
-### Ernst & Young (EY)
-**Backend Developer** · *Sep 2022 – Apr 2025*
-
-- Computer vision API (Python/OpenCV)
-- Digital key SAP integration
-- SAP interfaces & data pipelines
-
-</td>
-</tr>
-</table>
+<img src="./assets/tech-stack.svg" width="100%" alt="Tech stack: Go, Python, Java, C++, Bash, Kubernetes, Docker, Helm, Istio, Argo, GitHub, GitLab, Git, PostgreSQL, Grafana, Prometheus, ROS, Gazebo, RViz, Copilot, Claude, Herdr, Orca" />
 
 </div>
 
-## `> Featured Project — Master's Thesis`
+<h2 align="center"><img src="./assets/title-work.svg" width="100%" alt="Where I work" /></h2>
 
 <div align="center">
 
-### [Collaborative GNSS Meaconing Detection via UWB + CUSUM](https://github.com/Shovar/tfm_meaconing_ws)
-
-<img src="https://img.shields.io/badge/ROS_2-8D70B8?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
-<img src="https://img.shields.io/badge/Gazebo-C9A7FF?style=flat-square&logo=gazebo&logoColor=111111" alt="Gazebo" />
-<img src="https://img.shields.io/badge/Python-B99AE8?style=flat-square&logo=python&logoColor=111111" alt="Python" />
-<img src="https://img.shields.io/badge/Jupyter-6D568C?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-
-*Detects GNSS spoofing attacks on robot swarms by cross-checking GNSS distance against physical UWB radio distance — using a CUSUM sequential detector.*
+<img src="./assets/work.svg" width="100%" alt="Where I work. CaixaBank Tech. Software Engineer · Apr 2025 – Present. Go microservices for multi-cluster K8s; K8s service-publishing API + Istio + Vault; GitOps automation (ArgoCD + webhooks); Distributed locking &amp; write-behind cache; Observability with Grafana. Ernst &amp; Young (EY). Backend Developer · Sep 2022 – Apr 2025. Computer vision API (Python/OpenCV); Digital key SAP integration; SAP interfaces &amp; data pipelines." />
 
 </div>
 
-```text
-$ GNSS distance  ──╮
-                   ├──▶  δ = D_UWB − D_GNSS  ──▶  CUSUM  ──▶  ALARM
-  UWB distance   ──╯
-```
+<h2 align="center"><img src="./assets/title-project.svg" width="100%" alt="Featured Project" /></h2>
 
 <div align="center">
 
-| Zero false positives | ~67ms detection | 2 simulated robots | 5 automated experiments |
-|:---:|:---:|:---:|:---:|
-
-**[→ View full repository](https://github.com/Shovar/tfm_meaconing_ws)**
+<a href="https://github.com/Shovar/tfm_meaconing_ws"><img src="./assets/project.svg" width="100%" alt="Featured project: Collaborative GNSS Meaconing Detection via UWB + CUSUM. Built with ROS 2, Gazebo, Python and Jupyter. Detects GNSS spoofing attacks on robot swarms by cross-checking GNSS distance against physical UWB radio distance — using a CUSUM sequential detector. Flow: GNSS distance and UWB distance feed δ = D_UWB − D_GNSS, then CUSUM, then an alarm. Zero false positives, ~67ms detection, 2 simulated robots, 5 automated experiments. View full repository." /></a>
 
 </div>
 
-## `> Education`
+<h2 align="center"><img src="./assets/title-education.svg" width="100%" alt="Education" /></h2>
 
 <div align="center">
 
-**M.Sc. Robotics & Automation Engineering** — Universidad Europea de Madrid `2025–now`
-<br/>
-**M.Sc. Computer Engineering** — UPC-FIB `2022–2024`
-<br/>
-**B.Sc. Computer Engineering** — UPC-FIB `2018–2022`
-
-<br/><br/>
-
-Spanish (native) · Catalan (native) · English (professional)
+<img src="./assets/education.svg" width="100%" alt="Education. M.Sc. Robotics &amp; Automation Engineering — Universidad Europea de Madrid, 2025–now. M.Sc. Computer Engineering — UPC-FIB, 2022–2024. B.Sc. Computer Engineering — UPC-FIB, 2018–2022. Languages: Spanish (native) · Catalan (native) · English (professional)" />
 
 </div>
