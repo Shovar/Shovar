@@ -137,22 +137,30 @@ def draw_icon(doc, slug, cx, cy, size):
 
 # ---------- header ----------
 def header():
-    h = 300
-    d = Doc(W, h, "Toni García Alcón. Go · Kubernetes · Cloud-Native. Software Engineer @ CaixaBank. "
-                  "Go microservices on multi-cluster Kubernetes. GitOps · Istio · Vault · ArgoCD. Robotics & Automation.")
+    h = 360
+    # Each entry is one bullet; a bullet may wrap onto continuation rows.
+    role = "Software Engineer @CaixaBank Tech"
+    bullets = [["Backend and platform engineering: Go, Python, C++, distributed systems"],
+               ["Applied AI and LLMs: agents, local models,", "tool integration (MCP), AI-assisted coding"],
+               ["Robotics and control: ROS 2, Nav2, SLAM, EKF, H∞"],
+               ["DevOps: Kubernetes, Docker, GitOps, CI/CD, Grafana, Prometheus"],
+               ["M.Sc. in Computer Engineering and Robotics & Automation"]]
+    d = Doc(W, h, "Toni García Alcón. " + role + ". " + ". ".join(" ".join(b) for b in bullets) + ".")
     d.rect(0, 0, W, h, BG)
-    d.add(d.stars(70, 11, avoid=[(36, 40, 560, 230)]))
+    d.add(d.stars(70, 11, avoid=[(36, 40, 660, 310)]))
     d.text(40, 92, "TONI GARCÍA ALCÓN", "PS", 28, INK)
-    d.text(40, 138, "Go · Kubernetes · Cloud-Native", "VT", 28, LILAC)
-    lines = ["Software Engineer @ CaixaBank", "Go microservices on multi-cluster Kubernetes",
-             "GitOps · Istio · Vault · ArgoCD", "Robotics & Automation"]
-    for i, s in enumerate(lines):
-        y = 184 + i * 32
-        d.text(40, y, ">", "VT", 24, BRIGHT)
-        d.text(64, y, s, "VT", 24, INK if i == 0 else MUTED)
-    d.add(f'<rect class="cur" x="{64 + width_of(lines[-1], "VT", 24) + 6:.0f}" y="{184 + 3 * 32 - 18}" width="12" height="20" fill="{LILAC}"/>')
+    d.text(40, 142, role, "VT", 30, LILAC)
+    y = 188
+    for bullet in bullets:
+        d.text(40, y, ">", "VT", 22, BRIGHT)
+        for row in bullet:
+            fit(row, "VT", 22, 650)
+            d.text(64, y, row, "VT", 22, MUTED)
+            y += 30
+    last = bullets[-1][-1]
+    d.add(f'<rect class="cur" x="{64 + width_of(last, "VT", 22) + 6:.0f}" y="{y - 30 - 16}" width="11" height="19" fill="{LILAC}"/>')
     # pixel sparkle
-    cx, cy, sc = 790, 150, 10
+    cx, cy, sc = 830, 180, 10
     for x, y, w, hh, c in [(0, -6, 2, 3, DIM), (-2, -3, 4, 3, DIM), (-1, -1, 2, 2, INK), (0, 2, 2, 4, DIM), (-6, -1, 4, 2, DIM),
                            (2, -1, 4, 2, DIM), (-1, -3, 2, 2, LILAC)]:
         d.rect(cx + x * sc, cy + y * sc, w * sc, hh * sc, c)

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Toni García Alcón. Go · Kubernetes · Cloud-Native. Software Engineer @ CaixaBank. Go microservices on multi-cluster Kubernetes. GitOps · Istio · Vault · ArgoCD. Robotics &amp; Automation." />
+<img src="./assets/header.svg" width="100%" alt="Toni García Alcón. Software Engineer @CaixaBank Tech. Backend and platform engineering: Go, Python, C++, distributed systems. Applied AI and LLMs: agents, local models, tool integration (MCP), AI-assisted coding. Robotics and control: ROS 2, Nav2, SLAM, EKF, H∞. DevOps: Kubernetes, Docker, GitOps, CI/CD, Grafana, Prometheus. M.Sc. in Computer Engineering and Robotics &amp; Automation." />
 
 <a href="mailto:9300toni@gmail.com"><img src="./assets/chip-email.svg" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/"><img src="./assets/chip-linkedin.svg" alt="LinkedIn" /></a>
