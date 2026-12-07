@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "chosen": "01-profile.html",
+  "handoffs": {
+    "01-profile.html": {
+      "status": "implemented",
+      "queued": false,
+      "sentAt": "2026-12-07T15:34:02.779Z",
+      "startedAt": null,
+      "implementedAt": "2026-12-07T15:36:18.213Z",
+      "note": "Adapted the artboard to the repository's GitHub profile README: local finite animated terminal header, lilac/black badges, and Markdown-compatible sections. No web app runs in this project."
+    }
+  }
+}

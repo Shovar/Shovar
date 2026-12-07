@@ -1,0 +1,13 @@
+{
+  "title": "GitHub profile — shell style",
+  "brief": "A visual-only preview of the existing GitHub profile README. Preserve its professional content; use a 1990s shell interface, lilac-and-black palette, finite reduced-motion-aware animation, inline technology logos, and a pixel-art black hole as decoration without adding space-related wording.",
+  "artboards": [
+    {
+      "file": "01-profile.html",
+      "title": "Profile shell",
+      "tradeoff": "Distinctive terminal-like framing while keeping the original profile content readable and familiar",
+      "width": 1440,
+      "height": 1200
+    }
+  ]
+}
