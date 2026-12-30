@@ -19,8 +19,8 @@ FONTS = {"PS": "pressstart2p/PressStart2P-Regular.ttf", "VT": "vt323/VT323-Regul
 UA = {"User-Agent": "profile-assets/1.0"}
 
 W = 960
-BG, PANEL, LINE, DIVIDER = "#07050c", "#120d1b", "#765b8f", "#49345f"
-LILAC, BRIGHT, SOFT, INK, MUTED, DIM = "#c9a7ff", "#e2caff", "#d7b6ff", "#f1eaff", "#c4b8da", "#8e65bd"
+BG, PANEL, LINE, DIVIDER = "#090d20", "#171531", "#7666a8", "#403e75"
+LILAC, BRIGHT, SOFT, INK, MUTED, DIM = "#c9a7ff", "#ffae85", "#91d8f7", "#f8f6ff", "#c7c9e6", "#799bd6"
 
 
 def get(url):
@@ -127,7 +127,7 @@ def icon_paths(slug):
 
 def draw_icon(doc, slug, cx, cy, size):
     if len(slug) == 1:  # letter mark for tools without a published logo
-        doc.rect(cx - size / 2, cy - size / 2, size, size, "#281a38", "#8b67b0")
+        doc.rect(cx - size / 2, cy - size / 2, size, size, "#25204a", LINE)
         doc.text(cx, cy + size * 0.18, slug, "PS", round(size * 0.45), BRIGHT, "middle")
         return
     vb, paths = icon_paths(slug)
@@ -159,13 +159,15 @@ def header():
             y += 30
     last = bullets[-1][-1]
     d.add(f'<rect class="cur" x="{64 + width_of(last, "VT", 22) + 6:.0f}" y="{y - 30 - 16}" width="11" height="19" fill="{LILAC}"/>')
-    # pixel sparkle
-    cx, cy, sc = 830, 180, 10
-    for x, y, w, hh, c in [(0, -6, 2, 3, DIM), (-2, -3, 4, 3, DIM), (-1, -1, 2, 2, INK), (0, 2, 2, 4, DIM), (-6, -1, 4, 2, DIM),
-                           (2, -1, 4, 2, DIM), (-1, -3, 2, 2, LILAC)]:
-        d.rect(cx + x * sc, cy + y * sc, w * sc, hh * sc, c)
-    for x, y in [(-9, -8), (8, -7), (9, 7), (-9, 8), (-4, -6), (4, 5)]:
-        d.add(f'<rect class="s" x="{cx + x * sc}" y="{cy + y * sc}" width="{sc}" height="{sc}" fill="{LILAC}" style="animation-duration:6s;animation-delay:-{abs(x + y)}s"/>')
+    # A ringed planet gives the header a retro space-poster silhouette.
+    d.add('<defs><linearGradient id="planet" x1="0" y1="0" x2="0" y2="1">'
+          '<stop stop-color="#ffbf8b"/><stop offset=".48" stop-color="#f37673"/>'
+          '<stop offset="1" stop-color="#9b5baf"/></linearGradient></defs>')
+    d.add('<ellipse cx="830" cy="180" rx="112" ry="31" fill="none" stroke="#799bd6" stroke-width="8" transform="rotate(-20 830 180)"/>')
+    d.add('<circle cx="830" cy="180" r="68" fill="url(#planet)"/>')
+    d.add('<path d="M760 211c25 15 75 13 126-6s82-44 83-61" fill="none" stroke="#ffae85" stroke-width="8"/>')
+    d.rect(775, 168, 110, 4, "#e7898f")
+    d.rect(786, 192, 88, 4, "#d075a2")
     d.add(f'<rect class="scan" x="0" y="0" width="{W}" height="14" fill="{LILAC}"/>')
     d.rect(0, h - 4, W, 4, DIVIDER)
     d.save("header.svg")
@@ -188,6 +190,7 @@ def title(name, label):
     d.add(d.stars(14, zlib.crc32(name.encode()) % 1000, avoid=[(0, 8, 420, 40)]))
     d.text(0, 36, ">", "PS", 18, BRIGHT)
     d.text(34, 36, label.upper(), "PS", 18, LILAC)
+    d.rect(34, 47, 80, 3, BRIGHT)
     fit(label.upper(), "PS", 18, 880)
     d.save(name)
 
@@ -272,7 +275,7 @@ def project():
     x = 24
     for label, slug in [("ROS 2", "ros"), ("Gazebo", "G"), ("Python", "python"), ("Jupyter", "jupyter")]:
         w = int(width_of(label, "VT", 20)) + 52
-        d.rect(x, 66, w, 36, "#0a0710", DIVIDER)
+        d.rect(x, 66, w, 36, BG, DIVIDER)
         draw_icon(d, slug, x + 20, 84, 18)
         d.text(x + 36, 91, label, "VT", 20, INK)
         x += w + 10
@@ -282,7 +285,7 @@ def project():
     # detection flow, drawn with pixel boxes
     fy = 190
     def box(bx, by, bw, bh, label, font="VT", size=20, fill=INK):
-        d.rect(bx, by, bw, bh, "#0a0710", LINE)
+        d.rect(bx, by, bw, bh, BG, LINE)
         d.text(bx + bw / 2, by + bh / 2 + size * .3, label, font, size, fill, "middle")
     def arrow(x1, x2, yy):
         d.rect(x1, yy - 1, x2 - x1 - 8, 3, LILAC)
@@ -290,7 +293,7 @@ def project():
     box(24, fy, 190, 40, "GNSS distance"); box(24, fy + 56, 190, 40, "UWB distance")
     d.rect(214, fy + 19, 14, 3, LILAC); d.rect(214, fy + 75, 14, 3, LILAC); d.rect(227, fy + 19, 3, 59, LILAC)
     arrow(230, 280, fy + 48)
-    d.rect(280, fy + 22, 330, 52, "#0a0710", LINE)
+    d.rect(280, fy + 22, 330, 52, BG, LINE)
     d.chars["PS"].update("δ")
     d.add(f'<text x="445" y="{fy + 54}" text-anchor="middle" class="ps" font-size="12" fill="{LILAC}">δ = D_UWB - D_GNSS</text>')
     d.chars["PS"].update("δ = D_UWB - D_GNSS")
@@ -302,7 +305,7 @@ def project():
     sw = (W - 48 - 3 * 12) / 4
     for i, s in enumerate(stats):
         sx = 24 + i * (sw + 12)
-        d.rect(sx, 330, sw, 48, "#0a0710", LINE)
+        d.rect(sx, 330, sw, 48, BG, LINE)
         d.text(sx + sw / 2, 361, s, "VT", 20, SOFT, "middle")
         fit(s, "VT", 20, sw - 12)
     d.text(24, 430, "→ VIEW FULL REPOSITORY", "PS", 12, LILAC)
